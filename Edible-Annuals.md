@@ -3,7 +3,10 @@
 * Cilantro
 * Dill
 * Parsley
+
 Plant these in pots or tall raised beds so the soil warms faster
+
+***
 
 **Best When Transplanted:**
 * Basil
@@ -16,6 +19,8 @@ Plant these in pots or tall raised beds so the soil warms faster
 * Pumpkins
 * Squash
 * Tomatoes
+
+***
 
 **Not sure yet:**
 * Beans - have only DS & have had good results
