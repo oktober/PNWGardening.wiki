@@ -9,58 +9,58 @@ This information is for gardening in the Pacific Northwest - Zone 8b.
 
 ***
 
-**Growing Calendar**
-* _Late January:_
+## Growing Calendar
+* ### Late January:
   * Start inside: Bulbing onions (9/4" pot)
   * Make garden TODO list & start planning things out
   * If it's really cold, can prune blueberries (open-vase shape)
   * Start inside: Brassicas, violas, snapdragons _(or in milk greenhouses)_
-* _Late February:_
+* ### Late February:
   * Start inside: Spring/green onions (16/4" pot), Oregon Spring tomatoes
-* _Early March:_
+* ### Early March:
   * Start inside: Peas, lettuce _(or start in milk greenhouses)_
   * Can divide ferns when fiddleheads appear
   * Divide hostas
-* _Late March:_
+* ### Late March:
   * DS: Parsley, peas, beet family (with cloche)
   * Transplant: Peas, spring onions
-* _Early-Mid April:_
+* ### Early-Mid April:
   * DS: Carrots, dill, parsley, cilantro
   * Start inside: Basil, tomatoes
   * Transplant: Lettuce, Oregon Spring tomatoes
   * _{optional}_ Start inside: Zinnias, balloon flower, sunflowers, strawflowers, cosmos, columbine, ipomopsis, linaria, marigolds, borage, chamomile
-* _Late April:_
+* ### Late April:
   * Transplant: Bulbing onions (6" apart), brassicas
   * _{optional}_ DS: Nasturtiums, alyssum
-* _Early-Mid May:_
+* ### Early-Mid May:
   * DS: Beans, seed potatoes
   * Start inside: Cucumbers, peppers, squashes, watermelon, cantaloupe
   * _{optional}_ Start inside: Tithonia
-* _Late May:_
+* ### Late May:
   * Start inside: Spring/green onions (for succession sowing)
   * Transplant: Tomatoes, basil
-* _June_:
+* ### June:
   * Start inside: Corn salad, lettuce, brassicas
   * Transplant: Cucumbers, peppers, squashes, watermelon, cantaloupe
   * **Stop watering garlic**
-* _Late June:_
+* ### Late June:
   * DS: Beet family, carrots
-* _Early-Mid July:_
+* ### Early-Mid July:
   * DS: Peas, Pole beans
   * Harvest garlic & onions when tops are 1/2-1/3 yellow
-* _Late July:_
+* ### Late July:
   * Transplant: Corn salad, lettuce, brassicas, spring/green onions
-* _Late August:_
+* ### Late August:
   * DS: Cilantro
-* _Early September:_
+* ### Early September:
   * _{optional}_ DS: Lupine, California Poppy, Larkspur
-* _Late September:_
+* ### Late September:
   * DS: Beet family, cilantro, carrots
-* _October:_
+* ### October:
   * Plant garlic & spring bulbs
   * Divide hostas
   * Transplant perennials
-* _November:_
+* ### November:
   * Add 4-6" mulch to winter carrots
   * Plant next year's garden
   * Order seeds
