@@ -26,7 +26,7 @@ This information is for gardening in the Pacific Northwest - Zone 8b.
   * **Transplant:** Peas, spring onions
 * ### Early-Mid April:
   * **DS:** Carrots, dill, parsley, cilantro
-  * **Start inside:** Basil, tomatoes
+  * **Start inside:** Basil, tomatoes, peppers
   * **Transplant:** Lettuce, Oregon Spring tomatoes
   * _{optional}_ **Start inside:** Zinnias, balloon flower, sunflowers, strawflowers, cosmos, columbine, ipomopsis, linaria, marigolds, borage, chamomile
 * ### Late April:
@@ -34,7 +34,7 @@ This information is for gardening in the Pacific Northwest - Zone 8b.
   * _{optional}_ **DS:** Nasturtiums, alyssum
 * ### Early-Mid May:
   * **DS:** Beans, seed potatoes
-  * **Start inside:** Cucumbers, peppers, squashes, watermelon, cantaloupe
+  * **Start inside:** Cucumbers, squashes, watermelon, cantaloupe
   * _{optional}_ **Start inside:** Tithonia
 * ### Late May:
   * **Start inside:** Spring/green onions (for succession sowing)
