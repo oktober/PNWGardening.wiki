@@ -9,7 +9,9 @@ Plant these in pots or tall raised beds so the soil warms faster
 ***
 
 **Best When Transplanted:**
+* Arugula (Rocket)
 * Basil
+* Brassicas
 * Cucumbers
 * Kale
 * Lettuce
@@ -25,3 +27,29 @@ Plant these in pots or tall raised beds so the soil warms faster
 **Not sure yet:**
 * Beans - have only DS & have had good results
 * Beets - have only DS, but struggle to get decent yields
+
+***
+
+# List of Edible Annuals
+
+## Arugula (Rocket)
+
+**How many plants for 4 people?** 20
+
+**Sowing**
+* early-mid spring & in late summer
+* DS 1/4" deep early
+
+**Space (per square foot):** 2
+
+**Container/Soil/Fertilizer/Water**
+* 6"+ deep container
+* Keep well watered during hot weather
+
+**Growing Difficulty:** Moderate
+
+**Notes:**
+* Needs sunny location during cooler season to avoid bolting
+* Harvest outer leaves as plant matures or cut back for plant regrowth
+
+***
