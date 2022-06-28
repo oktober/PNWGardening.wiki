@@ -72,3 +72,47 @@ Plant these in pots or tall raised beds so the soil warms faster
 
 **Notes:**
 * Pinch back to encourage bushiness and discourage flowering
+
+***
+
+## Beans
+
+**How many plants for 4 people?** 4-8
+
+**Sowing**
+* DS 1-1.5” deep
+
+**Space (per square foot):** 4 (Bush), 2 (Pole)
+
+**Container/Soil/Fertilizer/Water**
+* 15” or larger, deep container
+* Warm loamy, and lightly fertilized soil
+* Water deeply
+* Pole Beans need a trellis
+
+**Growing Difficulty:** Moderate
+
+**Notes:**
+* Sow every 2 weeks from May until 2 months before 1st frost (end of August?)
+* Racoons like to eat them
+
+***
+
+## Beets
+
+**How many plants for 4 people?** 20-40
+
+**Sowing**
+* DS 1/2” deep March - August
+
+**Space (per square foot):** 9
+
+**Container/Soil/Fertilizer/Water**
+* 6” or larger, deep container
+* Prefers light, sandy loam-type soil
+* Add lime for better flavor
+
+**Growing Difficulty:** Moderate
+
+**Notes:**
+* Timing + fertilizer needs are tough
